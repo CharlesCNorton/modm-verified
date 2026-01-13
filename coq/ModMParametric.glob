@@ -1,0 +1,213 @@
+DIGEST 4e53364b19e1647d0a69df8ab52e438c
+FModMParametric
+R216:221 Coq.ZArith.ZArith <> <> lib
+R239:241 Coq.micromega.Lia <> <> lib
+def 320:328 <> weight_at
+R335:335 Coq.Numbers.BinNums <> Z ind
+binder 331:331 <> m:1
+R343:343 Coq.Numbers.BinNums <> Z ind
+binder 339:339 <> i:2
+R348:348 Coq.Numbers.BinNums <> Z ind
+R358:362 Coq.ZArith.BinInt Z eqb def
+R366:370 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R365:365 ModMParametric <> i:2 var
+R371:371 ModMParametric <> m:1 var
+R383:385 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R386:386 ModMParametric <> m:1 var
+def 462:467 <> cumsum
+R474:474 Coq.Numbers.BinNums <> Z ind
+binder 470:470 <> m:3
+R482:484 Coq.Init.Datatypes <> nat ind
+binder 478:478 <> k:4
+R489:489 Coq.Numbers.BinNums <> Z ind
+R502:502 ModMParametric <> k:4 var
+R513:513 Coq.Init.Datatypes <> O constr
+R524:524 Coq.Init.Datatypes <> S constr
+R543:545 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R532:537 ModMParametric <> cumsum:5 def
+R539:539 ModMParametric <> m:3 var
+R546:554 ModMParametric <> weight_at def
+R556:556 ModMParametric <> m:3 var
+R559:566 Coq.ZArith.BinInt Z of_nat def
+R568:568 ModMParametric <> k:4 var
+prf 627:637 <> weight_step
+R647:647 Coq.Numbers.BinNums <> Z ind
+binder 640:640 <> m:7
+binder 642:643 <> kz:8
+R660:663 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R655:658 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R654:654 ModMParametric <> m:7 var
+R671:676 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R666:669 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R664:665 ModMParametric <> kz:8 var
+R708:710 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R685:687 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R679:683 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R677:678 ModMParametric <> kz:8 var
+R684:684 ModMParametric <> m:7 var
+R688:696 ModMParametric <> weight_at def
+R698:698 ModMParametric <> m:7 var
+R703:705 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R701:702 ModMParametric <> kz:8 var
+R711:711 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R718:723 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R714:716 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R712:713 ModMParametric <> kz:8 var
+R724:724 ModMParametric <> m:7 var
+R760:768 ModMParametric <> weight_at def
+R790:793 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R802:804 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R796:800 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R796:800 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R818:832 Coq.ZArith.BinInt Z mod_pos_bound thm
+R790:793 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R802:804 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R796:800 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R796:800 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R818:832 Coq.ZArith.BinInt Z mod_pos_bound thm
+R853:860 Coq.ZArith.BinInt Z eq_dec def
+R865:869 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R875:877 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R853:860 Coq.ZArith.BinInt Z eq_dec def
+R865:869 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R875:877 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R981:983 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R967:967 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R974:979 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R970:972 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R981:983 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R967:967 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R974:979 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R970:972 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1005:1021 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1005:1021 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1005:1021 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1065:1067 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1061:1063 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1065:1067 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1061:1063 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1098:1107 Coq.ZArith.BinInt Z mod_same thm
+R1098:1107 Coq.ZArith.BinInt Z mod_same thm
+R1143:1152 Coq.ZArith.BinInt Z eqb_refl thm
+R1143:1152 Coq.ZArith.BinInt Z eqb_refl thm
+R1143:1152 Coq.ZArith.BinInt Z eqb_refl thm
+R1274:1276 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1270:1272 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1264:1268 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1274:1276 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1270:1272 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1264:1268 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1320:1322 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1306:1306 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1313:1318 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1309:1311 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1331:1333 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1325:1329 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1320:1322 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1306:1306 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1313:1318 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1309:1311 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1331:1333 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1325:1329 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1355:1371 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1355:1371 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1355:1371 Coq.ZArith.BinInt Z add_mod_idemp_l thm
+R1395:1405 Coq.ZArith.BinInt Z mod_small thm
+R1395:1405 Coq.ZArith.BinInt Z mod_small thm
+R1395:1405 Coq.ZArith.BinInt Z mod_small thm
+R1395:1405 Coq.ZArith.BinInt Z mod_small thm
+R1446:1449 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R1432:1432 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1439:1444 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1435:1437 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1446:1449 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R1432:1432 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1439:1444 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1435:1437 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1551:1554 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1537:1537 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1544:1549 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1540:1542 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1551:1554 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1537:1537 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1544:1549 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1540:1542 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1577:1584 Coq.ZArith.BinInt Z eqb_eq thm
+R1577:1584 Coq.ZArith.BinInt Z eqb_eq thm
+prf 1686:1698 <> cumsum_eq_mod
+R1705:1705 Coq.Numbers.BinNums <> Z ind
+binder 1701:1701 <> m:9
+R1713:1715 Coq.Init.Datatypes <> nat ind
+binder 1709:1709 <> k:10
+R1728:1733 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1723:1726 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R1722:1722 ModMParametric <> m:9 var
+R1744:1746 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1734:1739 ModMParametric <> cumsum def
+R1741:1741 ModMParametric <> m:9 var
+R1743:1743 ModMParametric <> k:10 var
+R1747:1747 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1758:1763 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1748:1755 Coq.ZArith.BinInt Z of_nat def
+R1757:1757 ModMParametric <> k:10 var
+R1764:1764 ModMParametric <> m:9 var
+R1841:1849 Coq.ZArith.BinInt Z mod_0_l thm
+R1841:1849 Coq.ZArith.BinInt Z mod_0_l thm
+R1868:1873 ModMParametric <> cumsum def
+R1881:1886 ModMParametric <> cumsum def
+R1881:1886 ModMParametric <> cumsum def
+R1914:1921 Coq.ZArith.BinInt Z of_nat def
+R1924:1924 Coq.Init.Datatypes <> S constr
+R1948:1950 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1937:1944 Coq.ZArith.BinInt Z of_nat def
+R1914:1921 Coq.ZArith.BinInt Z of_nat def
+R1924:1924 Coq.Init.Datatypes <> S constr
+R1948:1950 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1937:1944 Coq.ZArith.BinInt Z of_nat def
+R1972:1982 ModMParametric <> weight_step thm
+R1972:1982 ModMParametric <> weight_step thm
+prf 2040:2050 <> cumsum_mod2
+binder 2061:2061 <> k:11
+R2074:2076 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2064:2069 ModMParametric <> cumsum def
+R2073:2073 ModMParametric <> k:11 var
+R2077:2077 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2088:2093 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2078:2085 Coq.ZArith.BinInt Z of_nat def
+R2087:2087 ModMParametric <> k:11 var
+R2118:2130 ModMParametric <> cumsum_eq_mod thm
+R2118:2130 ModMParametric <> cumsum_eq_mod thm
+prf 2154:2164 <> cumsum_mod3
+binder 2175:2175 <> k:12
+R2188:2190 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2178:2183 ModMParametric <> cumsum def
+R2187:2187 ModMParametric <> k:12 var
+R2191:2191 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2202:2207 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2192:2199 Coq.ZArith.BinInt Z of_nat def
+R2201:2201 ModMParametric <> k:12 var
+R2232:2244 ModMParametric <> cumsum_eq_mod thm
+R2232:2244 ModMParametric <> cumsum_eq_mod thm
+prf 2268:2278 <> cumsum_mod5
+binder 2289:2289 <> k:13
+R2302:2304 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2292:2297 ModMParametric <> cumsum def
+R2301:2301 ModMParametric <> k:13 var
+R2305:2305 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2316:2321 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2306:2313 Coq.ZArith.BinInt Z of_nat def
+R2315:2315 ModMParametric <> k:13 var
+R2346:2358 ModMParametric <> cumsum_eq_mod thm
+R2346:2358 ModMParametric <> cumsum_eq_mod thm
+prf 2382:2392 <> cumsum_mod7
+binder 2403:2403 <> k:14
+R2416:2418 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2406:2411 ModMParametric <> cumsum def
+R2415:2415 ModMParametric <> k:14 var
+R2419:2419 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2430:2435 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2420:2427 Coq.ZArith.BinInt Z of_nat def
+R2429:2429 ModMParametric <> k:14 var
+R2460:2472 ModMParametric <> cumsum_eq_mod thm
+R2460:2472 ModMParametric <> cumsum_eq_mod thm
+R2504:2516 ModMParametric <> cumsum_eq_mod thm
